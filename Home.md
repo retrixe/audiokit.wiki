@@ -1,7 +1,7 @@
 # AudioKit, formerly 'Raspbian Music'
 
 AudioKit is a music application specially designed for Linux devices. Backports for Windows MIGHT be available.
-It is based on pyglet and will be versatile and elegant.
+It is based on pyglet and will be versatile and elegant. You may notice that this project was hosted on BitBucket, we have now moved to GitHub.
 
 ## This project is a work in progress...
 
