@@ -11,8 +11,8 @@ Features support for OGG/Vorbis, AU, MP3, MP2, WMA and WAV formats. More will be
 Will soon have a full-fledged GUI.
 
 ## Installation
-See [Installation!](https://bitbucket.org/ibrahimansari/raspbian-music/wiki/Installation!)
+See [Installation!](https://github.com/ibu2004/audiokit/wiki/Installation)
 
 ## Get involved!
 Oh please do!
-See [Get involved!](https://bitbucket.org/ibrahimansari/raspbian-music/wiki/Get%20involved!)
+See [Get involved!](https://github.com/ibu2004/audiokit/wiki/Get-started!)
