@@ -1,2 +1,0 @@
-AudioKit is open-source and is licensed under the GNU GPL v3 license. Currently we are in "lack of developers" crisis and we seriously need some helpers. If you wish to get involved, please submit some PRs, it will be really appreciated.  
-Another thing, other people may also commit to the repository, although their commits will need to await approval. We are short on people and any minor and insignificant help will be appreciated. To make issues and get totally involved, please contact me.
