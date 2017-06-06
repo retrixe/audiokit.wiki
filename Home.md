@@ -15,4 +15,4 @@ See [Installation!](https://github.com/ibu2004/audiokit/wiki/Installation)
 
 ## Get involved!
 Oh please do!
-See [Get involved!](https://github.com/ibu2004/audiokit/wiki/Get-started!)
+See [Get involved!](https://github.com/ibu2004/audiokit/wiki/Get-involved!)
